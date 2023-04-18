@@ -12,6 +12,12 @@ Only logged in users should be able to create subreddits, otherwise you get redi
 - As a logged in user, I should be able to make a subreddit and upon successful creation be redirected to it.
 - When I am a logged in user an click on "create a community" in the homepage, a modal pops up allowing me to enter relevant subreddit details.
 
+Editing a subreddit
+- As the owner of a subreddit, I should be allowed to edit information about the subreddit, such as its name, description, and images.
+
+Deleting a subreddit
+- As the owner of a subreddit, I should be allowed to delete a subreddit.
+
 Browsing collections of subreddits -
 Subreddits will be browsable by category (e.g., gaming, entertainment, politics, science, etc) or in a 'view all subreddits' page and should be searchable by name.
 
@@ -19,6 +25,12 @@ Creating a post within a subreddit -
 Only logged in users should be able to make posts, otherwise you get redirected to the login/signup page.
 - As a logged in user, I should be able to create posts on subreddits. When my post is successfully submitted, I should be redirected to my post.
 - I can do so by clicking on the "create post" button found within each subreddit, which redirects me to a page where I can enter relevant post details.
+
+Editing posts -
+- As the author of a post or owner of a subreddit, I should be allowed to modify existing posts.
+
+Deleting posts-
+- As the author of a post or owner of a subreddit, I should be allowed to delete existing posts.
 
 Browsing an individual subreddit -
 Subreddit posts will be ordered by post date.
